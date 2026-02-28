@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing — Добро пожаловать</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">Landing</a>
+      <ul class="nav-links">
+        <li><a href="#about">О проекте</a></li>
+        <li><a href="#features">Возможности</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Создаём цифровой опыт</h1>
+        <p class="hero-subtitle">Современный лендинг с вниманием к деталям и удобству использования</p>
+        <div class="hero-actions">
+          <a href="#features" class="btn btn-primary">Узнать больше</a>
+          <a href="#contact" class="btn btn-secondary">Связаться</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-inner"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <h2>О проекте</h2>
+      <p class="section-text">Это стартовая страница для вашего проекта. Настройте контент, стили и структуру под свои задачи. Код написан просто и понятно — легко менять и расширять.</p>
+    </section>
+
+    <section id="features" class="section section-features">
+      <h2>Возможности</h2>
+      <ul class="features-grid">
+        <li class="feature-card">
+          <span class="feature-icon">◆</span>
+          <h3>Адаптивность</h3>
+          <p>Корректное отображение на телефонах, планшетах и десктопах</p>
+        </li>
+        <li class="feature-card">
+          <span class="feature-icon">◇</span>
+          <h3>Простота</h3>
+          <p>Чистый HTML, CSS и минимум JavaScript — без лишних зависимостей</p>
+        </li>
+        <li class="feature-card">
+          <span class="feature-icon">○</span>
+          <h3>Скорость</h3>
+          <p>Быстрая загрузка и плавная анимация для комфортного просмотра</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <h2>Контакты</h2>
+      <p class="section-text">Напишите нам или найдите нас в соцсетях.</p>
+      <div class="contact-links">
+        <a href="mailto:hello@example.com" class="contact-link">hello@example.com</a>
+        <a href="#" class="contact-link">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Landing. Сделано с вниманием к деталям.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
